@@ -24,7 +24,7 @@
         "start": "wp-scripts start"
     },
     "dependencies": {
-        "@wordpress/blocks": "^15.4.0",
+        "@wordpress/blocks": "^15.17.0",
         "@wordpress/create-block": "^4.74.0",
         "@wordpress/data": "^9.28.0",
         "@wordpress/dom-ready": "^3.5.0",
